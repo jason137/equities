@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "spdr"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+
+PyYAML = "~=6.0.0"
+numpy = "^2.3.5"
+seaborn = "^0.13.2"
+matplotlib = "^3.10.7"
+pandas = "^2.3.3"
+pyarrow = "^22.0.0"
+tqdm = "^4.67.1"
+setuptools = "^80.9.0"
+numba = "^0.62.1"
+loguru = "^0.7.3"
+# rls = {path = "../rls", develop = true}
+scipy = "^1.17.0"
+polars = "^1.37.1"
+optuna = "^4.7.0"
+plotly = "^6.5.2"
+ipython = "^9.10.0"
+yfinance = "^1.2.0"
+
+[tool.poetry.group.dev.dependencies]
+ipython = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
